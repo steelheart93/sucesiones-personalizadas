@@ -37,4 +37,4 @@ a una implementación con tests.
 
 - La fórmula se reconstruye en `docs/matematica/`.
 - El cuaderno reproducible está en `experiments/reconstruccion.mjs`.
-- La app nueva vivirá en la raíz del repo (Astro + Svelte), no en este directorio.
+- La app nueva vive en `src/` (Astro + Svelte), no en este directorio.

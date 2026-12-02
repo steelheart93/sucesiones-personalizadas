@@ -1,0 +1,58 @@
+---
+import 'katex/dist/katex.min.css';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Sucesiones personalizadas — el siguiente número lo eliges tú',
+  description = 'Laboratorio interactivo para construir y verificar una fórmula personal de interpolación polinómica.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f5f0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <span class="brand-mark">π</span>
+        <span class="brand-copy">
+          <strong>Sucesiones personalizadas</strong>
+          <small>el siguiente número lo eliges tú</small>
+        </span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#laboratorio">Laboratorio</a>
+        <a
+          href="https://github.com/steelheart93/sucesiones-personalizadas"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub
+        </a>
+      </nav>
+    </header>
+
+    <div id="laboratorio" class="page-shell">
+      <slot />
+    </div>
+
+    <footer class="site-footer">
+      <p>
+        Una forma personal de la interpolación de Newton. El código y las fórmulas son abiertos; los
+        ejemplos se verifican con aritmética exacta.
+      </p>
+    </footer>
+  </body>
+</html>

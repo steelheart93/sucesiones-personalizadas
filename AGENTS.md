@@ -13,6 +13,7 @@
 |---|---|
 | Intención, reconstrucción y notación | `docs/matematica/` |
 | Verificación matemática | `experiments/reconstruccion.mjs` |
+| App y laboratorio | `src/` |
 | Fuente original (video, ASR) | `transcripcion/` |
 | Canon del libro (fase 3) | `libro/canon/` |
 | Capítulos (fase 3) | `src/content/docs/libro/` + `libro/registros/` |
@@ -37,7 +38,10 @@
 |---|---|
 | Verificar matemática | `node experiments/reconstruccion.mjs` |
 | Regenerar ASR | `node scripts/fetch-transcripcion.mjs` |
-| Tests/build de la app | `?` (cuando exista el stack) |
+| Desarrollo | `npm run dev` |
+| Tests | `npm test` |
+| Chequeo de tipos | `npm run check` |
+| Build | `npm run build` |
 
 ## Validación
 
@@ -61,7 +65,7 @@
 
 - La fórmula no predice: construye o verifica. Mostrar C y P.
 - Encuadre: original en su forma + conexión con Newton; sin reclamar novedad matemática.
-- Stack: Astro + Starlight + Svelte + TypeScript + KaTeX; no agregar nada sin justificar.
+- Stack: Astro + Svelte + TypeScript + KaTeX; Starlight cuando se retome el libro. No agregar nada sin justificar.
 - Legacy en `legacy/2018/`; no borrar sin confirmación.
 - Libro: voz cercana + rigor; canon antes de prosa; cada capítulo con registro.
 
