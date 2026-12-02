@@ -1,6 +1,6 @@
 # 00 — La intención de la fórmula
 
-> **Estado:** reconstrucción en curso (2026-12-02).
+> **Estado:** reconstrucción cerrada; investigación de fuentes en `04-fuentes.md`.
 > **Objetivo:** entender qué quería hacer la fórmula de 2018 antes de elegir notación,
 > escribir la app o redactar el libro.
 >
@@ -176,3 +176,15 @@ node experiments/reconstruccion.mjs
 
 El script no tiene dependencias externas y usa fracciones exactas. Si alguna comprobación
 falla, termina con código de salida 1.
+
+La app repite esta verificación en el navegador, con tres vistas:
+fórmula del papel, polinomio de Newton y construcción del video.
+
+## 9. Investigación posterior
+
+La fórmula es equivalente a la interpolación de Newton/Gregory–Newton, conocida desde
+1687. No es un resultado nuevo. La investigación completa, con fuentes y herramientas
+interactivas que ya existen, está en `04-fuentes.md`.
+
+El foco del proyecto pasa a ser el **laboratorio de comprobación**. El libro queda en
+pausa.
