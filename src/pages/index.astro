@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Lab from '../components/Lab.svelte';
+---
+
+<BaseLayout>
+  <Lab client:load />
+  <noscript>
+    <p class="noscript">
+      Este laboratorio necesita JavaScript para calcular y mostrar la comprobación.
+    </p>
+  </noscript>
+</BaseLayout>

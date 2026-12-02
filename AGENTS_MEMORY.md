@@ -21,6 +21,12 @@
   el usuario.
 - 2026-12-02 — La transcripción se obtiene de los subtítulos automáticos de YouTube y se
   corrige a mano. El ASR literal se conserva; la versión revisada es la de lectura.
+- 2026-12-02 — Investigación: la fórmula es equivalente a la interpolación de
+  Newton/Gregory–Newton (1687). No se presentará como hallazgo nuevo. Foco en el
+  laboratorio; libro en pausa. Ver `docs/matematica/04-fuentes.md`.
+- 2026-12-02 — Laboratorio MVP implementado con Astro 7 + Svelte 5 + TypeScript + KaTeX.
+  Tres vistas: fórmula del papel, polinomio de Newton y construcción del video. Tests,
+  `npm run check` y `npm run build` pasan. Starlight se difiere hasta retomar el libro.
 
 ## Trampas y fallos conocidos
 
@@ -33,6 +39,9 @@
   polinómica. No presentarla como predictor universal.
 - El prototipo de 2018 tiene errores de índice y de productoria; no usarlo como base de
   código.
+- En Svelte, las llaves de LaTeX dentro de un atributo estático (`tex="..._{i=1}..."`)
+  se interpretan como expresiones JS. Usar `tex={'...'}` para los literales con llaves.
+  Síntoma: error de build `i is not defined`.
 
 ## Entorno y herramientas
 
