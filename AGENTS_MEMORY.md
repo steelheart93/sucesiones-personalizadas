@@ -39,6 +39,8 @@
 - Windows 11, PowerShell. Node 26, Python 3.15, ffmpeg disponible.
 - No hay `pnpm` ni `yarn` verificados; usar `npm` cuando se instale el stack.
 - El README original estaba en UTF-16; el nuevo se escribe en UTF-8.
+- 2026-12-02 — La configuración de VS Code (`.vscode/`) es local y está ignorada;
+  no se versiona. Se eliminó la carpeta heredada de otro proyecto.
 
 ## Preferencias del autor
 
