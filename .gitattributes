@@ -1,0 +1,14 @@
+# Normaliza los finales de línea en el repo.
+* text=auto eol=lf
+
+# Binarios
+*.jpeg binary
+*.jpg binary
+*.png binary
+*.gif binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.otf binary
